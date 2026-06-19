@@ -1,0 +1,67 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#1B4332"/>
+    </linearGradient>
+    <!-- 葉のシャドウ用フィルター -->
+    <filter id="leafShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- 光沢ハイライト（右上の柔らかい光） -->
+  <ellipse cx="720" cy="200" rx="320" ry="240" fill="white" opacity="0.06"/>
+
+  <!-- ====== 葉（メインアイコン）====== -->
+  <!-- 葉のシルエット：先端が尖った楕円形、下部に二股の切れ込み -->
+  <g filter="url(#leafShadow)">
+    <path d="
+      M512 110
+      C390 110 240 230 210 400
+      C185 545 250 670 380 740
+      C390 745 396 736 388 728
+      C350 690 320 640 330 580
+      C342 514 390 476 430 455
+      C468 435 500 430 512 430
+      C524 430 556 435 594 455
+      C634 476 682 514 694 580
+      C704 640 674 690 636 728
+      C628 736 634 745 644 740
+      C774 670 839 545 814 400
+      C784 230 634 110 512 110 Z
+    " fill="white" opacity="0.95"/>
+    <!-- 葉脈（中央縦線）-->
+    <rect x="502" y="430" width="20" height="260" rx="10" fill="#D1FAE5" opacity="0.9"/>
+    <!-- 葉脈（左斜め）-->
+    <line x1="502" y1="520" x2="430" y2="590" stroke="#D1FAE5" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+    <line x1="502" y1="590" x2="410" y2="650" stroke="#D1FAE5" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+    <!-- 葉脈（右斜め）-->
+    <line x1="522" y1="520" x2="594" y2="590" stroke="#D1FAE5" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+    <line x1="522" y1="590" x2="614" y2="650" stroke="#D1FAE5" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+  </g>
+
+  <!-- ====== 聴診器（診断アイコン）====== -->
+  <!-- 聴診器の頭部（チェスト・ピース）：右下 -->
+  <g opacity="0.92">
+    <!-- 外輪 -->
+    <circle cx="726" cy="750" r="80" fill="none" stroke="#52B788" stroke-width="32"/>
+    <!-- 内側の点（膜） -->
+    <circle cx="726" cy="750" r="28" fill="#52B788"/>
+
+    <!-- チューブ：下から上、左へカーブして左耳部分へ -->
+    <!-- チューブ縦部 -->
+    <line x1="726" y1="670" x2="726" y2="560" stroke="#52B788" stroke-width="28" stroke-linecap="round"/>
+    <!-- チューブ横カーブ -->
+    <path d="M726 560 Q726 480 656 480 L540 480" fill="none" stroke="#52B788" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Y字分岐（耳管） -->
+    <path d="M540 480 Q490 480 470 440 L460 410" fill="none" stroke="#52B788" stroke-width="24" stroke-linecap="round"/>
+    <path d="M540 480 Q490 480 510 440 L520 410" fill="none" stroke="#52B788" stroke-width="24" stroke-linecap="round"/>
+    <!-- 耳先端（イヤーピース） -->
+    <circle cx="460" cy="406" r="20" fill="#52B788"/>
+    <circle cx="520" cy="406" r="20" fill="#52B788"/>
+  </g>
+</svg>
